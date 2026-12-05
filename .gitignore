@@ -1,0 +1,25 @@
+
+# React and Node
+node_modules/
+frontend/dist/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE and operating system
+.vscode/
+.DS_Store
+Thumbs.db
